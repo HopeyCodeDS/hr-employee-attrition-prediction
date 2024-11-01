@@ -50,13 +50,7 @@ Newly Created Features:
 - `JobSatisfaction_YearsInCurrentRole`: An interaction feature between `JobSatisfaction` and `YearsInCurrentRole`. Reasoning: Higher tenure with high satisfaction might indicate stability, while low satisfaction in a long tenure may indicate a higher risk of attrition.
 
 ### 5. Data Visualizations:
-We visualized key features such as Age, JobSatisfaction, WorkLifeBalance, and their correlations with the target variable Attrition.
-
-**Age Distribution**:
-- We created a histogram to visualize the age distribution of employees in the dataset. Most employees are aged between 25 and 45, with a noticeable decline in attrition for employees above the age of 50.
-
-**Correlation Heatmap**:
-- A heatmap was plotted to understand the relationships between numerical variables. We found a strong correlation between TotalWorkingYears and YearsAtCompany, which may suggest that employees with longer working years tend to stay longer at the company.
+We visualized key features such as Age, JobSatisfaction, WorkLifeBalance,... and their correlations with the target variable Attrition.
 
 ### 6. Data Preparation:
 We handle class imbalances, using SMOTE, since some of our data is rather skewed. 
